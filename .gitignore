@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.swp
+.venv/
+venv/
+
+# 由 create_nanobot.py 產生，含 config/API key，不納版控
+nanobots/

@@ -1,0 +1,2 @@
+# 執行 create_nanobot.py 所需
+pyyaml>=6.0
