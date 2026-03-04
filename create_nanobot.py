@@ -142,7 +142,6 @@ def run_unified(args) -> None:
             "container_name": f"nanobot-{b['name']}",
             "command": ["nanobot", "gateway"],
             "restart": "unless-stopped",
-            "ports": [f"{b['port']}:18790"],
             "volumes": [f"./config/{b['name']}:/root/.nanobot"],
             "deploy": {
                 "resources": {
@@ -168,8 +167,7 @@ def run_unified(args) -> None:
 
     print(f"已加入 bot：{os.path.abspath(root)}")
     print(f"  - config/{name}/config.json")
-    print(f"  - 埠號: {port}")
-    print(f"  - 共 {len(bots)} 個 bot")
+    print(f"  - 共 {len(bots)} 個 bot（不暴露 port，避免與主機衝突）")
     print()
     print("啟動方式:")
     print(f"  cd {root}")
